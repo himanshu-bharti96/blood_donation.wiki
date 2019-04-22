@@ -11,4 +11,13 @@
 [7. Blood Request](https://github.com/Himanshu-bharati/blood_donation/wiki/Blood-Request)<br>
 [8. Admin Panel](https://github.com/Himanshu-bharati/blood_donation/wiki/Admin-Panel)<br>
 
+# Softwares Used
+
+`Laravel`<br>
+`Xampp`<br>
+`AWS to Host`
+`PHPUNIT for unit testing`
+`phing for code coverage`
+
+
 
