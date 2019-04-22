@@ -15,9 +15,9 @@
 
 `Laravel`<br>
 `Xampp`<br>
-`AWS to Host`
+`AWS to Host`<br>
 `PHPUNIT for unit testing`
-`phing for code coverage`
+<br>`phing for code coverage`
 
 
 
